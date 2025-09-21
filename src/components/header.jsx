@@ -1,5 +1,5 @@
 //ASSETS
-import CV from '../assets/cv1.pdf'
+import CV from '../assets/cvKevEn.pdf'
 import LOGO from '../assets/Logo.webp'
 import AUTHOR from '../assets/blog-author.webp'
 
