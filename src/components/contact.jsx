@@ -1,7 +1,7 @@
 //HOOKS
 import { useRef, useEffect } from "react";
 //ASSETS
-import CV from '../assets/cvKev.pdf'
+import CV from '../assets/cvKevEn.pdf'
 
 const Contact = () => {
 
