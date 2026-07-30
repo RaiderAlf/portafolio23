@@ -14,7 +14,7 @@ import awsImg from '../assets/aws.png'
 import dockerImg from '../assets/docker.png'
 import goImg from '../assets/golang.png'
 
-
+//fix
 const Portafolio = () => {
 
     const portfolio = useRef(null)
