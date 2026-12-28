@@ -37,7 +37,7 @@ const Courses = () => {
             id: 3,
             date: "April 2023",
             title: "Henry FullStack Web Developer",
-            description: "Bootcamp with 700 hours of theoretical-practical coursework and individual and group projects for its approval.",
+            description: "Bootcamp with 800 hours of theoretical-practical coursework and individual and group projects for its approval.",
             certificate: "https://certificates.soyhenry.com/new-cert?id=3098bf1a587d95a0e340836d49612293031c97da4b14f69f4ce0622b7cbf04aa"
         },
         {

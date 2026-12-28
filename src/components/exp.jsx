@@ -21,14 +21,20 @@ const Exp = () => {
 
     const events = [
         {
+            id: 5,
+            date: "March 2026 - Present",
+            title: "JPH Lions (Grupo Gestión)",
+            description: "Senior FullStack Developer. Technical lead of the company's core system migration. Legacy migrations to NestJS and Angular, analytics portals, employee service center (CAC), recruitment portal and Legal department apps."
+        },
+        {
             id: 1,
-            date: "July 2024 - Act",
-            title: "SmartSoft Solutions LLC,",
+            date: "July 2024 - March 2026",
+            title: "SmartSoft Solutions LLC",
             description: "FullStack Developer - Semi-Senior"
         },
         {
             id: 2,
-            date: "Jume 2024 - July 2024",
+            date: "June 2024 - July 2024",
             title: "Hyperreality Company",
             description: "FullStack Developer"
         },
@@ -54,7 +60,7 @@ const Exp = () => {
                         Experience
                     </h2>
                     <h3 className="pt-6 text-center font-header text-xl font-medium drop-shadow-lg text-grey-10 sm:text-2xl lg:text-3xl">
-                        My job expirence
+                        My job experience
                     </h3>
                 </div>
                 <div className="container mx-auto px-4 py-8">

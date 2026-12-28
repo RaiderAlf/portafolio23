@@ -33,11 +33,12 @@ const Resume = () => {
 
                 <div ref={resume} className="w-full text-center sm:w-3/4 lg:w-3/5 lg:text-left bg-gray-500 p-3 rounded-lg">
                     <h1 className='text-5xl lg:text-6xl text-primary font-bold drop-shadow-lg'>WHO AM I?</h1>
-                    <h3 className="pt-6 font-header text-xl text-grey-10 drop-shadow-lg font-medium sm:text-2xl lg:text-3xl">I&apos;m Kevin Alfonzo - <span className="text-secondary">FullStack Developer</span></h3>
+                    <h3 className="pt-6 font-header text-xl text-grey-10 drop-shadow-lg font-medium sm:text-2xl lg:text-3xl">I&apos;m Kevin Alfonzo - <span className="text-secondary">Senior FullStack Developer</span></h3>
 
                     <p className="indent-1 pt-4 font-body leading-relaxed text-secondary">
-                        Full Stack Developer with over 3 years of experience building web applications and microservices using GoLang, Node.js, and
-                        JavaScript, with a strong focus on performance, scalability, and user experience.
+                        Senior Full Stack Developer with nearly 5 years of experience building web applications, REST APIs and microservices using
+                        Node.js (NestJS), TypeScript, React, Angular and GoLang. I recently led the technical side of a company&apos;s core system migration,
+                        with a strong focus on maintainability, performance and scalability.
                         I enjoy collaborating closely with teams across design, QA, and product to create robust, maintainable solutions that truly add value
                         to end users
                     </p>
@@ -139,6 +140,10 @@ const Resume = () => {
 
                         <div className="w-10 h-14 lg:w-15 lg:h-15 text-center flex justify-center items-center">
                             <img src={imgMySQL} alt="MySQL" />
+                        </div>
+
+                        <div className="w-10 h-14 lg:w-15 lg:h-15 text-center flex justify-center items-center">
+                            <img width="96" height="96" src="https://img.icons8.com/color/96/nestjs.png" alt="NestJS" />
                         </div>
 
                         <div className="w-10 h-14 lg:w-15 lg:h-15 text-center flex justify-center items-center">

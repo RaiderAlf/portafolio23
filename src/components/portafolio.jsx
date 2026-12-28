@@ -81,10 +81,10 @@ const Portafolio = () => {
                     </div>
                 </a>
 
-                <a id="skillsLink" target="_blank" rel="noreferrer" href="https://https://konto-web.vercel.app/"
+                <a id="skillsLink" target="_blank" rel="noreferrer" href="https://konto-web.vercel.app/"
                     className="transform transition-all hover:scale-105 md:mx-0 rounded-lg opacity-90 hover:opacity-100 hover:[box-shadow:_0_0_10px_rgb(0_0_0_)] [box-shadow:_0_0_30px_rgb(0_0_0_/_50%)]">
                     <img src={konto} className="w-full rounded shadow" alt="portfolio image" />
-                    <a id='skills' className='opacity-0 bg-yellow absolute bottom-2 left-12 mx- rounded-xl font-bold hover:bg-primary hover:text-yellow text-primary p-4' href="https://eazychat.io/">Live Preview</a>
+                    <a id='skills' className='opacity-0 bg-yellow absolute bottom-2 left-12 mx- rounded-xl font-bold hover:bg-primary hover:text-yellow text-primary p-4' href="https://konto-web.vercel.app/">Live Preview</a>
                     <div id="skills" className='opacity-0 bg-white/80 h-fit w-fit p-4 absolute top-16 sm:left-0 lg:left-32 flex items-center justify-center rounded text-black' >
 
                         <img width="96" height="96" src="https://img.icons8.com/color/96/nextjs.png" alt="nextjs" />
