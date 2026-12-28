@@ -34,13 +34,6 @@ const Courses = () => {
             certificate: "https://www.efset.org/cert/Xk3Lva"
         },
         {
-            id: 3,
-            date: "April 2023",
-            title: "Henry FullStack Web Developer",
-            description: "Bootcamp with 800 hours of theoretical-practical coursework and individual and group projects for its approval.",
-            certificate: "https://certificates.soyhenry.com/new-cert?id=3098bf1a587d95a0e340836d49612293031c97da4b14f69f4ce0622b7cbf04aa"
-        },
-        {
             id: 4,
             date: "March 2023",
             title: "Desarrollo con NodeJs. Aplicacion, Testing y seguridad",
